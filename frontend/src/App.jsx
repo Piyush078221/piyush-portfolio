@@ -1,3 +1,4 @@
+import Admin from "./pages/Admin";
 import BackToTop from "./components/BackToTop";
 import Contact from "./components/Contact";
 import Education from "./components/Education";
@@ -10,6 +11,10 @@ import Reveal from "./components/Reveal";
 import Skills from "./components/Skills";
 
 export default function App() {
+  if(window.location.pathname === '/admin') {
+    return <Admin />;
+  }
+
   return (
     <>
       <Navbar />

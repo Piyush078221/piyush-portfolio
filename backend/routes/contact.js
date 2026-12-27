@@ -1,5 +1,5 @@
 import express from 'express';
-import rateLimit from 'express-rate-limit';
+import {rateLimit} from 'express-rate-limit';
 import Message from '../models/Message.js';
 import {z} from 'zod';
 import nodemailer from 'nodemailer';
