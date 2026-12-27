@@ -140,7 +140,7 @@ export default function Admin() {
                 <header className="admin-header">
                     <div>
                         <h1 style={{fontSize: '1.6rem'}}>Admin Dashboard</h1>
-                        <p className="admin-meta">Manage contact messages and featured rpojects.</p>
+                        <p className="admin-meta">Manage contact messages and featured projects.</p>
                     </div>
 
                     <div className="admin-header-actions">
