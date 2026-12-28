@@ -15,6 +15,10 @@ export default function Footer() {
                         LinkedIn
                     </a>
 
+                    <a href="/admin" style={{fontSize: '0.85rem',color: 'var(--text-secondary)', opacity: 0.7}}>
+                        Admin
+                    </a>
+
                 </div>
             </div>
         </footer>

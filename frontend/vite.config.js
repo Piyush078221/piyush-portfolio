@@ -35,6 +35,15 @@ export default defineConfig({
             purpose: 'any maskable',
           },
         ],
+        shortcuts: [
+          {
+            name: 'Admin Dashboard',
+            short_name: 'Admin',
+            description: 'Manage contact messages and projects.',
+            url: '/admin',
+            icons: [{src: '/pwa-192x192.png', sizes: '192x192'}],
+          },
+        ],
       },
     }),
   ],
